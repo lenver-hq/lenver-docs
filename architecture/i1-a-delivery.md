@@ -2,7 +2,7 @@
 
 A pessoa autenticada consulta a conta pessoal do MVP ou abre uma conta BRL nova. Ela informa o saldo anterior ao início da cobertura, revisa os termos devolvidos pela API e confirma a abertura. A API grava conta, base e recibo na mesma transação. A consulta devolve saldo, revisão e instante de referência. Uma conta própria antiga pode ser consultada por seleção explícita. Sem base confirmada, a API devolve `base_required` com `balanceMinor: null`.
 
-As decisões constam no [ADR 0006](../adr/0006-mvp-account-revision-and-coverage.md) e no [adendo ao ADR 0004](../adr/0004-idempotency-transactions.md). A [arquitetura proposta](https://ghcferrari75.atlassian.net/wiki/spaces/Lenver/pages/5898244), os [requisitos v0.2](https://ghcferrari75.atlassian.net/wiki/spaces/Lenver/pages/4391010) e as [decisões de produto](https://ghcferrari75.atlassian.net/wiki/spaces/Lenver/pages/98326) orientam o recorte.
+As decisões constam no [ADR 0006](../adr/0006-mvp-account-revision-and-coverage.md) e no [adendo ao ADR 0004](../adr/0004-idempotency-transactions.md). A arquitetura proposta, os requisitos v0.2 e as decisões de produto orientam o recorte.
 
 ## Contrato e ativação
 
