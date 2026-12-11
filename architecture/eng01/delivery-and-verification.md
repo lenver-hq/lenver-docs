@@ -596,3 +596,32 @@ Do not claim TestFlight acceptance before these steps. Do not use this lane as e
 The focused local runtime check applied the pending V6B migrations to a disposable PostgreSQL 16.14 database, built the current backend checkout, and started the compiled Nest application. Finance, identity and proof-issuer runtime sessions negotiated PostgreSQL TLS 1.3. A target with `sslmode=disable` was rejected before the HTTP listener opened. The running service returned `GET /health` 200; `GET /ready` returned 503 (`not_ready`) because recovery admission remained fail-closed.
 
 This records local synthetic runtime behavior only. `/ready` returned 503 (`not_ready`) because recovery admission remained closed. The check did not rerun unit, HTTP or integration suites, did not use an external staging host, and did not execute S06 or legacy adoption. The V6B matrix remains 38/39; independent J/K custody and active-lane job/writer disposition remain open. Code integration, synthetic distribution and production promotion retain separate decisions: pending production drills do not by themselves prohibit code integration, while TestFlight and production keep their own environment, signing, validation and authorization gates.
+
+### Source consolidation and focal verification · 10 December 2026
+
+Backend [PR #13](https://github.com/lenver-hq/lenver-backend/pull/13) and iOS [PR #15](https://github.com/lenver-hq/lenver-ios/pull/15) were merged into `main` by squash. Read-only comparison of Git tree hashes confirmed equivalence between the reviewed candidates and the merge commits.
+
+| Repository | Reviewed candidate | Merge commit | Identical Git tree |
+| --- | --- | --- | --- |
+| Backend | `ebceb7d77832295e2fe5c95796313683a9b8fb24` | [`af1b8a7b69ad78f3b9eefa6e01f9e2b84b27e6f2`](https://github.com/lenver-hq/lenver-backend/commit/af1b8a7b69ad78f3b9eefa6e01f9e2b84b27e6f2) | `6d8e8061b9a40eb07bd8fe24f09302ce4717fab9` |
+| iOS | `1766d04d53890c8cdac9210eed47103d1dff9830` | [`e146cbaa5c369496f09e5d409275899de6db718b`](https://github.com/lenver-hq/lenver-ios/commit/e146cbaa5c369496f09e5d409275899de6db718b) | `56412346f1cff070d3c55d37f42e83877f773720` |
+
+The 11 December continuity audit reports the following local execution counts from the private checkpoint records. These are distinct runs, not an aggregate test count; the documentation review did not rerun them.
+
+| Recorded run | Passed | Failed | Skipped |
+| --- | ---: | ---: | ---: |
+| Backend unit tests | 277 | 0 | 0 |
+| Backend HTTP tests | 49 | 0 | 0 |
+| PostgreSQL integration, initial | 165 | 1 | 25 |
+| PostgreSQL integration, final | 166 | 0 | 25 |
+| Dedicated backend suites | 25 | 0 | 0 |
+| Restricted upgrade | 3 | 0 | 0 |
+| iOS final Swift Testing/XCTest bundle | 179 | 0 | 1 |
+
+The reconciled iOS count follows the reported final result bundle, rather than the earlier narrative count of 181 passed. The final PostgreSQL run retains 25 skipped cases; do not describe it as complete execution of all cases. Earlier failures and historical results remain separate records.
+
+The final focal V3 detail/accessibility runs passed once on each of iPhone and iPad. The final V44B runs passed once for iPad Home and once for iPhone movement detail, using the dedicated read-only HTTPS fixture for the latter two audits. The iPhone V44B detail has a zero-issue baseline; the iPhone V3 detail has one known issue and the iPad focal screens have three known issues. The native-tab issue attribution limit, same-count masking risk and negative controls are documented in the [iOS audit limitations](https://github.com/lenver-hq/lenver-ios/blob/e146cbaa5c369496f09e5d409275899de6db718b/docs/ACCESSIBILITY_AUDIT_LIMITATIONS.md). The owner completed manual iPad inspection; Large Content Viewer behavior and full accessibility conformance were not established. This evidence does not establish physical Release acceptance or a V6-B integrated run.
+
+The current source enables the MVP account journey in DeviceDevelopment and non-Debug staging, and supports explicit Debug staging opt-in. Production does not enable it. Configuration capability is not proof of a validated or authorized deployment. Historical synthetic S06/V5 evidence from 5 December remains scoped to its recorded candidate; legacy adoption is still disabled and unaccepted for the current candidate.
+
+**Disposition:** source consolidation approved; V6-B integrated acceptance, independent J/K custody, active-lane writer/job disposition (38/39), and the two current D09 drills (0/2) remain open. V7 has not started. No staging activation, TestFlight upload or production promotion is authorized by this checkpoint. Existing requirements, acceptance gates and approved G06.1/G06.3 deferrals are unchanged. This dated entry supersedes earlier repository-state and focal-result snapshots only within its stated scope.
