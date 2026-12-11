@@ -7,9 +7,13 @@ Technical documentation for Lenver, a personal finance project focused on record
 
 ## Implementation status
 
-The published source includes email/password authentication, Sign in with Apple and explicit account linking, authenticated and idempotent writes, and the I1–I5 financial journey. The iOS account journey is available through a Debug opt-in. It covers a BRL opening balance, account history, dated balance checks, retroactive expense recovery, and audited corrections.
+The published source includes email/password authentication, Sign in with Apple and explicit account linking, authenticated and idempotent writes, and the I1–I5 financial journey. The iOS account journey is enabled in DeviceDevelopment and non-Debug staging builds, with explicit opt-in in Debug staging; it is not enabled by the production environment. It covers a BRL opening balance, account history, dated balance checks, retroactive expense recovery, and audited corrections.
 
 Live deployment, legacy-data adoption, and Apple capability and physical-device checks have separate verification requirements. The [backend OpenAPI contract](https://github.com/lenver-hq/lenver-backend/blob/main/openapi.yaml) describes the published API.
+
+### Source checkpoint · 10 December 2026
+
+[Backend PR #13](https://github.com/lenver-hq/lenver-backend/pull/13) and [iOS PR #15](https://github.com/lenver-hq/lenver-ios/pull/15) are merged into `main`. See the [engineering verification record](architecture/eng01/delivery-and-verification.md) for source provenance, focal V3/V44B simulator outcomes, reported test counts and remaining gates. This checkpoint does not close integrated V6-B acceptance, full accessibility conformance, physical Release or distribution. The approved product scope remains manual C+A; legacy adoption remains disabled pending its existing acceptance criteria. Real Open Finance integration remains post-MVP.
 
 ## Approved functional modeling
 
