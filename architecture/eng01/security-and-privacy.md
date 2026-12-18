@@ -1,5 +1,9 @@
 # Security and privacy
 
+## V6B source integration update · 18 December 2026
+
+Backend [PR #15](https://github.com/lenver-hq/lenver-backend/pull/15) is integrated at [`c950c70`](https://github.com/lenver-hq/lenver-backend/commit/c950c70aecf7283c9f38d7017c6dbbcc5622f062). The reviewed candidate records recovery integration 8/8 and coordinated deletion/J/K 12/12, both without skips; eight technical review findings were addressed, with a final technical GO for integration. These candidate results were not rerun after merge during this documentation update. They support source and local technical status only, not Product acceptance, independent external custody, active-lane writer/job qualification, real restore exercises, or operational approval. V6B remains 38/39, D09 0/2, and V7 has not started. Existing threat assessments and operational gates remain unchanged. See the [current engineering verification record](delivery-and-verification.md).
+
 ## DFD and trust boundaries
 
 ```mermaid
