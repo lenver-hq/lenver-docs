@@ -11,7 +11,11 @@ The published source includes email/password authentication, Sign in with Apple 
 
 Live deployment, legacy-data adoption, and Apple capability and physical-device checks have separate verification requirements. The [backend OpenAPI contract](https://github.com/lenver-hq/lenver-backend/blob/main/openapi.yaml) describes the published API.
 
-### Source checkpoint · 10 December 2026
+### Source checkpoint · 18 December 2026
+
+[iOS PR #17](https://github.com/lenver-hq/lenver-ios/pull/17) is merged at [`c7c18ff`](https://github.com/lenver-hq/lenver-ios/commit/c7c18ff9116fb266aaa724c2629a20991dc5ece8), and [Backend PR #15](https://github.com/lenver-hq/lenver-backend/pull/15) is merged at [`c950c70`](https://github.com/lenver-hq/lenver-backend/commit/c950c70aecf7283c9f38d7017c6dbbcc5622f062). The backend candidate's recovery and deletion/J/K suites recorded 8/8 and 12/12 without skips; the eight technical review findings were addressed and the final technical opinion was GO for integration. iOS PR #17 records a focused I1B simulator run (1/1) and scoped interface/accessibility checks. These candidate results were not rerun after merge during this documentation update; they are not Product acceptance or operational qualification. V6B remains 38/39, D09 0/2, and V7 has not started. Active-lane writer/job qualification, independent J/K custody, real restore exercises, and operational approval remain pending. Those recovery dependencies do not block independent MVP delivery. See the [engineering verification record](architecture/eng01/delivery-and-verification.md) and [Confluence technical status](https://ghcferrari75.atlassian.net/wiki/spaces/Lenver/pages/655361/Engenharia+Estado+t%C3%A9cnico+e+arquitetura).
+
+#### Historical source checkpoint · 10 December 2026
 
 [Backend PR #13](https://github.com/lenver-hq/lenver-backend/pull/13) and [iOS PR #15](https://github.com/lenver-hq/lenver-ios/pull/15) are merged into `main`. See the [engineering verification record](architecture/eng01/delivery-and-verification.md) for source provenance, focal V3/V44B simulator outcomes, reported test counts and remaining gates. This checkpoint does not close integrated V6-B acceptance, full accessibility conformance, physical Release or distribution. The approved product scope remains manual C+A; legacy adoption remains disabled pending its existing acceptance criteria. Real Open Finance integration remains post-MVP.
 
