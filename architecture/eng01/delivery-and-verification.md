@@ -641,3 +641,19 @@ The source merges are recorded in [iOS PR #17](https://github.com/lenver-hq/lenv
 **Operational dependencies still open:** verified disposition of active-lane writers and jobs (the 39th category); independent J/K custody and retained evidence; durable external control for fencing, epoch and restore; authenticated isolated validation; independent human review; and both D09 exercises with reconciliation, readback, and RPO/RTO evidence. These dependencies block only recovery and operational criteria that require them; they do not block independent MVP deliveries.
 
 The detailed candidate checkpoint is maintained in Confluence's [technical status](https://ghcferrari75.atlassian.net/wiki/spaces/Lenver/pages/655361/Engenharia+Estado+t%C3%A9cnico+e+arquitetura). Private evidence bundles and local checkpoint artifacts are not included in this public repository.
+
+## Local candidates · 24 December 2026
+
+The following records describe local candidates. Their presence in a checkout
+does not establish a merge, deployment, or distribution authorization.
+
+| Candidate | Recorded evidence | Remaining boundary |
+| --- | --- | --- |
+| Backend `2b6d9cd` | The source changes match the preserved synthetic runtime qualification. The isolated image exercised database authority over TLS 1.3, signed admission and coverage-seal checks. Missing, invalid and expired admission returned 503; valid admission restored readiness. A mismatched seal was rejected before startup. | The result covers the disposable synthetic lane. No live provider or deployed service was qualified. V6B remains 38/39 and D09 0/2; independent J/K custody and active-lane writer/job disposition remain open. |
+| iOS `1df46a6` | At accessibility text sizes, native History search uses automatic placement. Focused XXXL checks passed in English and Brazilian Portuguese, Light and Dark, on iOS 26.5 and 27.3. The always-visible control reproduced the overlap. Automated VoiceOver ran on 27.3 only. | Manual speech, focus and navigation on 26.5 remain unverified. Final accessibility acceptance is NO-GO. The five previously failing unit tests were resolved by local signing. All 15 unit tests passed with the required Keychain entitlement. |
+
+The signed StagingRelease Archive, physical iPhone journey, verified isolated
+server lane and authorized synthetic identities, frozen app/API/schema pair,
+and separate Internal Testing upload approval remain required for distribution.
+No Release, TestFlight, Product or production acceptance follows from these
+focused results. The documentation update did not rerun tests.
