@@ -5,6 +5,10 @@ Technical documentation for Lenver, a personal finance project focused on record
 - [Lenver Backend](https://github.com/lenver-hq/lenver-backend)
 - [Lenver iOS](https://github.com/lenver-hq/lenver-ios)
 
+## Case study
+
+[Lenver — Engineering reliable financial transaction recovery](case-studies/lenver/README.md)
+
 ## Implementation status
 
 The local candidates `2b6d9cd` (backend) and `1df46a6` (iOS) have scoped
