@@ -68,6 +68,31 @@ The closure package verified structure and reachability, exercised desk scenario
 
 ## Implementation and operational validation
 
+### Native first access · PR #22
+
+[iOS PR #22](https://github.com/lenver-hq/lenver-ios/pull/22), merged at
+[`d1a26d6`](https://github.com/lenver-hq/lenver-ios/commit/d1a26d6), adds an
+optional first-access demonstration. The welcome offers direct sign-in or
+exploration of balance, transactions and balance checks using labeled sample
+data. The S02 example retains BRL 845 calculated, BRL 800 reported and a
+BRL +45 difference. Confirming the sample check adds no transaction.
+
+Starting an account from the demo opens the existing authentication flow in a
+sheet. Canceling returns to the exploration and clears the fields. Restored
+sessions, financial eligibility and protected account deletion keep their
+existing guards. Only the first-access destination is retained across launches.
+The recorded focal simulator evidence is 10/10 passed, zero failures or skips,
+using synthetic authentication and eligibility responses. It establishes the
+scoped onboarding behavior. Manual VoiceOver, physical Release acceptance,
+isolated staging admission and TestFlight authorization remain open.
+
+Open Finance remains outside the MVP. The next product investigation is a
+conceptual assessment of potential benefit, regulatory and commercial
+feasibility, cost and financial integrity. Implementation requires a separate
+product decision. See the [technical delivery](../ios/onboarding.md).
+
+### Historical I1–I5 evidence
+
 The [historical domain description](domain-definition.md) records the early implementation snapshot. See [I1-A](../architecture/i1-a-delivery.md), [I1-B](../architecture/i1-b-delivery.md), [I2](../architecture/i2-delivery.md), [I3](../architecture/i3-delivery.md), [I4](../architecture/i4-delivery.md), [I5](../architecture/i5-delivery.md) and [authentication](../architecture/authentication.md) for implementation evidence. The I1–I5 financial journey is integrated with an iOS Debug opt-in. The current published API is documented in the [backend OpenAPI contract](https://github.com/lenver-hq/lenver-backend/blob/main/openapi.yaml).
 
 | Area | Historical I5 evidence | Remaining contract, product or operational evidence |
