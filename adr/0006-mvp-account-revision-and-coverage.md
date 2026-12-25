@@ -34,3 +34,9 @@ Decisão do incremento I1-A, derivada de D1–D3 e da especificação v0.2.
 - A base tem versões imutáveis. A abertura materializa a versão 1. Suspensão e correção avançam a mesma revisão da conta e condicionam o commit ao recibo canônico. A aplicação da versão atualiza a projeção vigente na mesma transação.
 - As leituras apresentam saldo indisponível durante suspensão e recálculo indisponível quando o corte antecede o início vigente. As conferências preservam valores originais e identificam a base aplicável pela revisão da observação.
 - Se o novo início cruza um dia sem hora, as cifras afetadas da prévia ficam indisponíveis até que o titular confirme uma hora dentro do intervalo original. A decisão usa o intervalo persistido e o relógio do servidor. A suspensão permite essa escrita auditada e protege a cobertura contra novas operações dependentes da base.
+
+## Extensão · Importação OFX
+
+- A prévia OFX vincula o documento exato, a revisão corrente, a cobertura, as identidades FITID e os candidatos de vínculo. Cada decisão elegível é explícita; vincular preserva o movimento existente e importar cria um movimento separado.
+- A reserva durável congela a chave, a conta, o digest do documento, o token da prévia, a revisão observada ao validá-la e as decisões normalizadas antes dos efeitos. A confirmação reivindica essa reserva e valida novamente a revisão e as dependências sob o bloqueio da conta. Cada movimento importado ou vínculo avança uma revisão. O lote inteiro, as revisões, as identidades, as evidências e o recibo são confirmados atomicamente.
+- Um rollback mantém a reserva e remove todos os efeitos do lote. Se outra escrita avançar a conta, a prévia original não pode confirmar. O titular pode consultar a reserva e fechá-la sem reter o arquivo; o encerramento sem efeito bloqueia o reenvio da mesma chave. Recibos de lotes já confirmados continuam reproduzíveis depois de alterações posteriores da revisão.
