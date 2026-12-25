@@ -9,6 +9,20 @@ Technical documentation for Lenver, a personal finance project focused on record
 
 [Lenver — Engineering reliable financial transaction recovery](case-studies/lenver/README.md)
 
+## OFX import · iOS PR #25
+
+[iOS PR #25](https://github.com/lenver-hq/lenver-ios/pull/25) was merged at
+[`fcaeb2b`](https://github.com/lenver-hq/lenver-ios/commit/fcaeb2b). The final
+validation report records 29 focused tests and one integrated simulator journey
+passing. The journey covered native file selection, review, explicit linking,
+confirmation, recovery after a lost response, and reimport without duplicate
+movements. See the [OFX import record](ios/ofx-import.md) for the supported
+profile and recovery rules.
+
+Physical-device acceptance, manual VoiceOver evaluation, and TestFlight
+authorization remain pending. Simulator evidence does not qualify distribution
+or real bank exports.
+
 ## Implementation status
 
 The local candidates `2b6d9cd` (backend) and `1df46a6` (iOS) have scoped
