@@ -39,6 +39,10 @@ Live deployment, legacy-data adoption, and Apple capability and physical-device 
 
 The models record approved product behavior. The technical documents below describe implementation at their respective delivery stages. Release and operational validation have separate evidence.
 
+The native first-access journey and its focal simulator evidence are recorded
+in [functional traceability](domain/functional-traceability.md#native-first-access--pr-22)
+and the [iOS onboarding delivery](ios/onboarding.md).
+
 ## Technical and historical documents
 
 - [ENG01 engineering baseline · v1.0 consolidated](architecture/eng01/README.md)
@@ -48,6 +52,7 @@ The models record approved product behavior. The technical documents below descr
 - [Early implementation domain snapshot](domain/domain-definition.md)
 - [Backend idempotency](backend/idempotency-strategy.md)
 - [iOS transaction creation](ios/create-transaction.md)
+- [iOS native onboarding](ios/onboarding.md)
 - [I3 retroactive expense recovery](architecture/i3-delivery.md)
 - [I4 audited corrections and check replacement](architecture/i4-delivery.md)
 - [I5 opening balance corrections and verification](architecture/i5-delivery.md)
